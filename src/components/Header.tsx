@@ -5,7 +5,7 @@ function Header() {
     <header className="header">
       <div className="header-container">
         <a href="/" className="logo">
-          Lakbay Bitbit
+          <img src="/images/logo.png" alt="Lakbay Bitbit" />
         </a>
         <nav className="nav">
           <a href="#products">Products</a>
